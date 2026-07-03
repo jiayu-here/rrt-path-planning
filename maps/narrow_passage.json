@@ -1,0 +1,20 @@
+{
+  "name": "narrow_passage",
+  "width": 620,
+  "height": 360,
+  "start": [40, 180],
+  "goal": [580, 180],
+  "obstacles": [
+    { "type": "rectangle", "x": 120, "y": 0, "width": 370, "height": 142 },
+    { "type": "rectangle", "x": 120, "y": 218, "width": 370, "height": 142 },
+    { "type": "circle", "x": 315, "y": 180, "radius": 18 }
+  ],
+  "planner": {
+    "step_size": 18,
+    "goal_radius": 20,
+    "goal_sample_rate": 0.2,
+    "max_iterations": 2500,
+    "robot_radius": 4,
+    "rewire_radius": 65
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "blocked_wall",
+  "width": 400,
+  "height": 260,
+  "start": [40, 130],
+  "goal": [360, 130],
+  "obstacles": [
+    { "type": "rectangle", "x": 180, "y": -10, "width": 40, "height": 280 }
+  ],
+  "planner": {
+    "step_size": 18,
+    "goal_radius": 18,
+    "goal_sample_rate": 0.15,
+    "max_iterations": 700,
+    "robot_radius": 3,
+    "rewire_radius": 55
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "mixed_obstacle_demo",
+  "width": 820,
+  "height": 520,
+  "start": [55, 460],
+  "goal": [770, 60],
+  "obstacles": [
+    { "type": "circle", "x": 170, "y": 390, "radius": 58 },
+    { "type": "circle", "x": 285, "y": 180, "radius": 62 },
+    { "type": "rectangle", "x": 380, "y": 300, "width": 130, "height": 80 },
+    {
+      "type": "polygon",
+      "points": [[520, 130], [625, 105], [670, 180], [610, 255], [535, 225]]
+    },
+    { "type": "rectangle", "x": 635, "y": 345, "width": 90, "height": 70 }
+  ],
+  "planner": {
+    "step_size": 24,
+    "goal_radius": 22,
+    "goal_sample_rate": 0.14,
+    "max_iterations": 550,
+    "robot_radius": 5,
+    "rewire_radius": 45
+  }
+}
